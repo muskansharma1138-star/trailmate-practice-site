@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Trailmate Outfitters (practice site)</title>
+<link rel="stylesheet" href="css/styles.css">
+<!-- 1. Page-level data goes into the dataLayer BEFORE GTM loads. -->
+<script>
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({ page_type: 'home', site_section: 'marketing', site_language: 'en', user_login_status: 'guest' });
+</script>
+<!-- 2. Config + GTM loader (see js/config.js). -->
+<script src="js/config.js"></script>
+<script src="js/analytics.js"></script>
+</head>
+<body data-page="home">
+<div class="ship-banner" id="shipping-banner">Free standard shipping on orders of $75 or more. This is a practice store: nothing really ships.</div>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" id="brand-link" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Trailmate</a>
+<nav class="main-nav" aria-label="Main"><a class="nav-link" href="products.html">Shop</a><a class="nav-link" href="blog.html">Trail Journal</a><a class="nav-link" href="contact.html">Contact</a></nav>
+<form class="site-search" id="site-search" role="search" action="products.html" method="get"><input id="site-search-input" name="q" type="search" placeholder="Search boots, packs..." autocomplete="off" required aria-label="Search products"><button type="submit" id="site-search-btn">Search</button></form>
+<a class="nav-link cart-link" id="cart-link" href="cart.html">Cart <span class="cart-count" id="cart-count">0</span></a>
+</div></header>
+<main id="main">
+<section class="wrap hero"><h1>Gear for slow miles.</h1><p>Boots, packs and layers for the trail. A practice store for Google Tag Manager and GA4.</p><a class="btn" id="hero-cta" href="products.html?category=Footwear">Shop footwear</a></section>
+<section class="wrap"><h2>Shop by category</h2><div class="grid"><a class="card category-link" data-category="Footwear" href="products.html?category=Footwear">🥾 Footwear</a><a class="card category-link" data-category="Packs" href="products.html?category=Packs">🎒 Packs</a><a class="card category-link" data-category="Camping" href="products.html?category=Camping">⛺ Camping</a><a class="card category-link" data-category="Apparel" href="products.html?category=Apparel">🧥 Apparel</a></div></section>
+<section class="wrap"><h2>Featured products</h2><div class="grid" id="featured-grid"></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><p class="footer-brand">Trailmate Outfitters</p><p>A fictional store built for practising Google Tag Manager and GA4. Nothing here is for sale.</p></div>
+<form class="newsletter" id="newsletter-form"><label for="newsletter-email">Get the Trail Journal by email</label>
+<div class="newsletter-row"><input id="newsletter-email" name="email" type="email" placeholder="you@example.com" required><button class="btn btn-newsletter" id="newsletter-submit" type="submit">Subscribe</button></div>
+<p class="form-msg" id="newsletter-msg" role="status"></p></form>
+<ul class="footer-links"><li><a class="footer-link" href="files/size-guide.pdf" download>Boot size guide (PDF)</a></li><li><a class="footer-link" href="contact.html">Contact us</a></li><li><a class="footer-link" href="blog.html">Trail Journal</a></li></ul>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/products.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
